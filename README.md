@@ -2,11 +2,11 @@
 
 ---
 
-## 📱 About the App
+##  About the App
 
 The **Smart Irrigation Monitor** is a modern Android application built with Jetpack Compose that provides real-time monitoring and control of irrigation systems. The app connects to Firebase Realtime Database to display live data from two irrigation sectors, offering farmers and agricultural professionals a comprehensive view of their irrigation infrastructure.
 
-### ✨ Key Features
+###  Key Features
 
 - 🌡️ **Real-time Moisture Monitoring** - Track soil moisture levels in both sectors with animated progress bars
 - 💧 **Valve Status Tracking** - Monitor valve on/off status for each sector
@@ -20,7 +20,7 @@ The **Smart Irrigation Monitor** is a modern Android application built with Jetp
 
 ---
 
-## 🚀 Screenshots
+##  Screenshots
 
 | |  |
 |-|--|
@@ -28,7 +28,7 @@ The **Smart Irrigation Monitor** is a modern Android application built with Jetp
 
 ---
 
-## 🔄 Project Flow Diagram
+##  Project Flow Diagram
 
 ```mermaid
 flowchart TD
@@ -116,7 +116,7 @@ flowchart TD
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### **Core Technologies**
 - **Kotlin** - Modern Android development language
@@ -140,7 +140,7 @@ flowchart TD
 
 ---
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Android Studio Hedgehog | 2023.1.1 or later
 - Android SDK API 24 (Android 7.0) or higher
@@ -150,7 +150,7 @@ flowchart TD
 
 ---
 
-## 🔧 Setup Instructions
+##  Setup Instructions
 
 ### 1. Clone the Repository
 ```bash
@@ -201,7 +201,7 @@ Set up your Firebase Realtime Database with the following structure:
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 app/
@@ -221,7 +221,7 @@ app/
 
 ---
 
-## 🎨 UI Components
+##  UI Components
 
 ### SectorCard
 - Displays moisture level with animated progress bar
@@ -238,7 +238,7 @@ app/
 
 ---
 
-## 📱 App Features in Detail
+##  App Features in Detail
 
 ### Real-time Data Monitoring
 The app uses Firebase Realtime Database listeners to provide instant updates when any irrigation system parameter changes.
@@ -254,7 +254,7 @@ The UI adapts to different screen sizes and orientations while maintaining usabi
 
 ---
 
-## 🔒 Permissions
+##  Permissions
 
 The app requires the following permissions:
 - `INTERNET` - For Firebase connectivity
@@ -262,7 +262,7 @@ The app requires the following permissions:
 
 ---
 
-## 🛡️ Security Considerations
+##  Security Considerations
 
 - Firebase Security Rules should be configured to restrict database access
 - Consider implementing user authentication for production use
@@ -270,7 +270,7 @@ The app requires the following permissions:
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -280,13 +280,13 @@ The app requires the following permissions:
 
 ---
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Your Name**
 - GitHub: [Kaustubh Deshpande](https://github.com/deshkaustubh)
